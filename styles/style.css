@@ -1,33 +1,114 @@
+
+
+
+
+
 .animation {
-	width: 2000px;
+	width: 2200px;
 	height: 950px;
 	border: 1px solid black;
-	
+  background-image: url(./../images/Soccer_Football_Stadium_high_resolution_preview_2588202.jpg);
 	position: relative;
   
 }
-#boy  {
-    position: absolute;
-     padding: 600px 0px 0px 0px;
-     width: 500px;
-     height: 300px;
-     animation-name: move;
-     animation-duration: 5s;
-     animation-delay: 1s;
-     animation-iteration-count: infinite;
-     animation-timing-function: linear;
-
-
+#boy {
+  width: 400px;
+  height: 300px;
+  padding: 600px 0px 0px 400px;
+  animation-name: mymove;
+  animation-duration: 4s;
+  animation-delay: 1s;
+ animation-iteration-count: infinite;
+ animation-timing-function: linear;
+ position: absolute;
+     
 }
-@keyframes move {
+
+#goalkeeper {
+  padding: 550px 0px 0px 0px;
+  width: 450px;
+  height: 300px;
+  position: absolute;
+  animation-name: animacia;
+  animation-duration: 10s;
+  animation-delay: 1s;
+ animation-iteration-count: infinite;
+ animation-timing-function: linear;
+ display: inline-block;
+}
+#goalkeeper2 {
+  width: 220px;
+  height: 220px;
+  padding: 620px 0px 0px 1600px;
+  position: absolute;
+  animation-name: animacia2;
+  animation-duration: 10s;
+  animation-delay: 1s;
+ animation-iteration-count: infinite;
+ animation-timing-function: linear;
+}
+#boy2 {
+  width: 400px;
+  height: 250px;
+  padding: 640px 0px 0px 1200px;
+  animation-name: animacia3;
+  animation-duration: 5s;
+  animation-delay: 1s;
+ animation-iteration-count: infinite;
+ 
+}
+
+@keyframes mymove {
   0% {
-     left: 0;
+    left: 1px;
   }
   100% {
-    left: 700;
-    right: 700;
+    left: 400px;
   }
 }
+
+@keyframes animacia{
+  0% {
+    transform: translate(0);
+  }
+  50% {
+    transform: translate(50px);
+  }
+  100% {
+    transform: translate(0px);
+  }
+
+}
+
+@keyframes animacia2 {
+ 0% {
+    transform: translate(0);
+  }
+  50% {
+    transform: translate(50px);
+  }
+  100% {
+    transform: translate(0px);
+  }
+}
+@keyframes animacia3 {
+ 0% {
+    transform: translate(20px);
+  }
+  50% {
+    transform: translate(100px);
+  }
+  100% {
+    transform: translate(20px);
+  }
+
+
+
+
+
+
+
+
 
 
 
